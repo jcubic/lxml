@@ -204,6 +204,7 @@ setup(
     maintainer="lxml dev team",
     maintainer_email="lxml@lxml.de",
     license="BSD-3-Clause",
+    license_files=["LICENSE.txt"],
     url="https://lxml.de/",
     project_urls={
         "Source": "https://github.com/lxml/lxml",

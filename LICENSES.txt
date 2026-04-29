@@ -1,3 +1,9 @@
+Note: this file describes the licenses of files in the lxml source
+repository at https://github.com/lxml/lxml . Files under doc/ (including
+doc/licenses/BSD.txt, doc/licenses/elementtree.txt and doc/licenses/GPL.txt)
+and the top-level test.py runner are part of the source repository only and
+are not shipped in the published distribution (sdist or wheel).
+
 lxml is copyright Infrae and distributed under the BSD license (see
 doc/licenses/BSD.txt), with the following exceptions:
 
